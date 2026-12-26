@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexuspoemmatch.github.io/barotrauma-save-editor/sitemap.xml
